@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 386" role="img" aria-label="Schéma conceptuel de deux chemins possibles">
+<rect width="720" height="386" fill="#102e39"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+<path d="M112 193L250 98H471L608 193" stroke="#5ee2b5"/>
+<path d="M112 193L250 287H471L608 193" stroke="#b0bdcf" stroke-dasharray="14 12"/>
+</g>
+<g fill="#102e39" stroke="#5ee2b5" stroke-width="4"><circle cx="250" cy="98" r="19"/><circle cx="471" cy="98" r="19"/></g>
+<g fill="#102e39" stroke="#b0bdcf" stroke-width="4"><circle cx="250" cy="287" r="19"/><circle cx="471" cy="287" r="19"/></g>
+<g fill="#e7f5f7" stroke="#102e39" stroke-width="5"><circle cx="112" cy="193" r="28"/><circle cx="608" cy="193" r="28"/></g>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#102e39"><text x="112" y="201">A</text><text x="608" y="201">B</text></g>
+<g font-family="system-ui,sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#e7f5f7"><text x="360" y="73">01</text><text x="360" y="339">02</text></g>
+</svg>

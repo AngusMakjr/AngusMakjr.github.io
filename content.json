@@ -1,0 +1,591 @@
+{
+  "textes": {
+    "aller-au-contenu": {
+      "fr": "Aller au contenu",
+      "en": "Skip to content"
+    },
+    "projets": {
+      "fr": "Projets",
+      "en": "Projects"
+    },
+    "competences": {
+      "fr": "Compétences",
+      "en": "Skills"
+    },
+    "parcours": {
+      "fr": "Parcours",
+      "en": "Background"
+    },
+    "ingenieur-electronique-telecommunications": {
+      "fr": " Ingénieur · Électronique & télécommunications",
+      "en": " Engineer · Electronics & Telecommunications"
+    },
+    "des-reseaux-plus-intelligents": {
+      "fr": "Des réseaux plus intelligents,",
+      "en": "Smarter, more reliable"
+    },
+    "fiables-et-programmables": {
+      "fr": " fiables et programmables.",
+      "en": " and programmable networks."
+    },
+    "je-travaille-a-la-convergence-de-lingenierie-res": {
+      "fr": "Je travaille à la convergence de l’ingénierie réseau, du SDN et de l’intelligence artificielle pour répondre aux enjeux de performance et d’automatisation des infrastructures.",
+      "en": "I work at the intersection of network engineering, SDN and artificial intelligence to address infrastructure performance and automation challenges."
+    },
+    "explorer-mes-projets": {
+      "fr": "Explorer mes projets",
+      "en": "Explore my projects"
+    },
+    "saint-louis-senegal-ouvert-aux-opportunites-prof": {
+      "fr": "Saint-Louis, Sénégal · Ouvert aux opportunités professionnelles et R&D",
+      "en": "Saint-Louis, Senegal · Open to professional and R&D opportunities"
+    },
+    "reseaux-telecoms": {
+      "fr": "RÉSEAUX & TÉLÉCOMS",
+      "en": "NETWORKS & TELECOMS"
+    },
+    "master-dingenierie": {
+      "fr": "Master d’ingénierie",
+      "en": "Master’s in Engineering"
+    },
+    "memoire-de-master-mention-tres-bien": {
+      "fr": "Mémoire de master · Mention Très Bien",
+      "en": "Master’s thesis · Très Bien distinction"
+    },
+    "1er-prix": {
+      "fr": "1er prix",
+      "en": "1st prize"
+    },
+    "asecna-innovation-days-2026-equipe-g5-ugb": {
+      "fr": "ASECNA Innovation Days 2026 · Équipe G5-UGB",
+      "en": "ASECNA Innovation Days 2026 · Team G5-UGB"
+    },
+    "specialisation-en-reseaux-programmables": {
+      "fr": "Spécialisation en réseaux programmables",
+      "en": "Focus on programmable networks"
+    },
+    "realisations": {
+      "fr": "Réalisations",
+      "en": "Selected projects"
+    },
+    "de-la-recherche-a-la-pratique": {
+      "fr": "De la recherche à la pratique.",
+      "en": "From research to practice."
+    },
+    "des-projets-qui-illustrent-mon-approche-analyser": {
+      "fr": "Des projets qui illustrent mon approche : analyser un problème, concevoir une solution et la rendre exploitable.",
+      "en": "Projects that reflect my approach: analyze a problem, design a solution and make it usable."
+    },
+    "recherche-memoire-de-master": {
+      "fr": "Recherche · Mémoire de master",
+      "en": "Research · Master’s thesis"
+    },
+    "reseaux-ip-mpls-intelligents": {
+      "fr": "Réseaux IP/MPLS intelligents",
+      "en": "Intelligent IP/MPLS networks"
+    },
+    "automatisation-et-optimisation-des-reseaux-ip-mp": {
+      "fr": "Automatisation et optimisation des réseaux IP/MPLS par intelligence artificielle et SDN. Une démarche de recherche sur l’adaptation des chemins et la qualité de service.",
+      "en": "Automation and optimization of IP/MPLS networks using artificial intelligence and SDN. Research into adaptive routing paths and quality of service."
+    },
+    "ia": {
+      "fr": "IA",
+      "en": "AI"
+    },
+    "etude-de-cas": {
+      "fr": "Étude de cas",
+      "en": "Case study"
+    },
+    "illustration-conceptuelle-sans-donnees-reelles": {
+      "fr": "Illustration conceptuelle · Sans données réelles",
+      "en": "Concept illustration · No real data"
+    },
+    "cartographie-interactive-et-outil-de-suivi-des-p": {
+      "fr": "Cartographie interactive et outil de suivi des points d’accès Wi-Fi pour le pilotage des infrastructures du campus.",
+      "en": "Interactive mapping and Wi-Fi access point monitoring tool for campus infrastructure management."
+    },
+    "cartographie": {
+      "fr": "Cartographie",
+      "en": "Mapping"
+    },
+    "gestion-ap": {
+      "fr": "Gestion AP",
+      "en": "AP management"
+    },
+    "decouvrir-le-projet": {
+      "fr": "Découvrir le projet",
+      "en": "Explore project"
+    },
+    "controle": {
+      "fr": "Contrôle",
+      "en": "Checking"
+    },
+    "validation": {
+      "fr": "Validation",
+      "en": "Validation"
+    },
+    "partage": {
+      "fr": "Partage",
+      "en": "Sharing"
+    },
+    "architecture-conceptuelle": {
+      "fr": "Architecture conceptuelle",
+      "en": "Conceptual architecture"
+    },
+    "innovation-projet-collaboratif": {
+      "fr": "Innovation · Projet collaboratif",
+      "en": "Innovation · Collaborative project"
+    },
+    "solution-intelligente-de-controle-et-de-partage": {
+      "fr": "Solution intelligente de contrôle et de partage de données aéronautiques. Premier prix de la catégorie ATM–SWIM/AIXM 5.1 aux ASECNA Innovation Days.",
+      "en": "Intelligent solution for checking and sharing aeronautical data. First prize in the ATM–SWIM/AIXM 5.1 category at ASECNA Innovation Days."
+    },
+    "agents-ia": {
+      "fr": "Agents IA",
+      "en": "AI agents"
+    },
+    "decouvrir-le-projet-2": {
+      "fr": "Découvrir le projet",
+      "en": "Explore project"
+    },
+    "autres-travaux-techniques": {
+      "fr": "Autres travaux techniques",
+      "en": "Other technical work"
+    },
+    "analyse-des-reseaux-mobiles": {
+      "fr": "Analyse des réseaux mobiles",
+      "en": "Mobile network analysis"
+    },
+    "evaluation-comparative-de-la-qualite-de-service": {
+      "fr": "Évaluation comparative de la qualité de service des réseaux mobiles sénégalais avec G-NetTrack Pro.",
+      "en": "Comparative assessment of mobile network quality of service in Senegal using G-NetTrack Pro."
+    },
+    "simulation-de-reseau-dentreprise": {
+      "fr": "Simulation de réseau d’entreprise",
+      "en": "Enterprise network simulation"
+    },
+    "conception-et-simulation-de-reseaux-avec-vlan-os": {
+      "fr": "Conception et simulation de réseaux avec VLAN, OSPF et HSRP dans Cisco Packet Tracer.",
+      "en": "Network design and simulation using VLAN, OSPF and HSRP in Cisco Packet Tracer."
+    },
+    "expertise-technique": {
+      "fr": "Expertise technique",
+      "en": "Technical expertise"
+    },
+    "mes-domaines-de-competences": {
+      "fr": "Mes domaines de compétences.",
+      "en": "My areas of expertise."
+    },
+    "des-competences-mobilisees-dans-la-formation-les": {
+      "fr": "Des compétences mobilisées dans la formation, les projets et les expériences de terrain.",
+      "en": "Skills developed through academic training, technical projects and practical experience."
+    },
+    "ingenierie-reseau": {
+      "fr": "Ingénierie réseau",
+      "en": "Network engineering"
+    },
+    "ip-mpls-routage-vlan-ospf-hsrp-dhcp-dns": {
+      "fr": "IP/MPLS · Routage · VLAN · OSPF · HSRP · DHCP · DNS",
+      "en": "IP/MPLS · Routing · VLAN · OSPF · HSRP · DHCP · DNS"
+    },
+    "reseaux-programmables": {
+      "fr": "Réseaux programmables",
+      "en": "Programmable networks"
+    },
+    "sdn-automatisation-optimisation-qualite-de-servi": {
+      "fr": "SDN · Automatisation · Optimisation · Qualité de service · IA appliquée",
+      "en": "SDN · Automation · Optimization · Quality of service · Applied AI"
+    },
+    "exploitation-diagnostic": {
+      "fr": "Exploitation & diagnostic",
+      "en": "Operations & troubleshooting"
+    },
+    "maintenance-supervision-diagnostic-equipements-c": {
+      "fr": "Maintenance · Supervision · Diagnostic · Équipements Cisco et Huawei",
+      "en": "Maintenance · Monitoring · Troubleshooting · Cisco and Huawei equipment"
+    },
+    "simulation-analyse": {
+      "fr": "Simulation & analyse",
+      "en": "Simulation & analysis"
+    },
+    "parcours-2": {
+      "fr": "Parcours",
+      "en": "Background"
+    },
+    "une-trajectoire-dingenieur": {
+      "fr": "Une trajectoire d’ingénieur.",
+      "en": "My engineering journey."
+    },
+    "decembre-2026": {
+      "fr": "Décembre 2026",
+      "en": "December 2026"
+    },
+    "master-dingenierie-en-electronique-et-telecommun": {
+      "fr": "Master d’ingénierie en électronique et télécommunications",
+      "en": "Master’s in Electronics and Telecommunications Engineering"
+    },
+    "universite-gaston-berger-de-saint-louis-soutenan": {
+      "fr": "Université Gaston Berger de Saint-Louis · Soutenance le 17 décembre 2026 · 17/20, mention Très Bien.",
+      "en": "Gaston Berger University, Saint-Louis · Thesis defended on December 17, 2026 · 17/20, Très Bien distinction."
+    },
+    "novembre-2026": {
+      "fr": "Novembre 2026",
+      "en": "November 2026"
+    },
+    "premier-prix-en-equipe-g5-ugb-categorie-atmswim": {
+      "fr": "Premier prix en équipe, G5-UGB, catégorie ATM–SWIM/AIXM 5.1.",
+      "en": "First prize as part of team G5-UGB, ATM–SWIM/AIXM 5.1 category."
+    },
+    "experience-de-terrain": {
+      "fr": "Expérience de terrain",
+      "en": "Practical experience"
+    },
+    "stage-en-maintenance-reseau-diagnostic-exploitat": {
+      "fr": "Stage en maintenance réseau : diagnostic, exploitation et optimisation du Wi-Fi du campus.",
+      "en": "Network maintenance internship: troubleshooting, operations and campus Wi-Fi optimization."
+    },
+    "formation-initiale": {
+      "fr": "Formation initiale",
+      "en": "Undergraduate studies"
+    },
+    "licence-en-electronique-et-telecommunications": {
+      "fr": "Licence en électronique et télécommunications",
+      "en": "Bachelor’s degree in Electronics and Telecommunications"
+    },
+    "universite-gaston-berger-de-saint-louis": {
+      "fr": "Université Gaston Berger de Saint-Louis.",
+      "en": "Gaston Berger University, Saint-Louis."
+    },
+    "construisons-les-reseaux": {
+      "fr": "Construisons les réseaux",
+      "en": "Let’s build the networks"
+    },
+    "de-demain": {
+      "fr": "de demain.",
+      "en": "of tomorrow."
+    },
+    "je-suis-ouvert-aux-opportunites-en-ingenierie-re": {
+      "fr": "Je suis ouvert aux opportunités en ingénierie réseau, aux collaborations scientifiques et aux projets de recherche et développement.",
+      "en": "I am open to network engineering opportunities, scientific collaborations and research and development projects."
+    },
+    "me-contacter-sur-linkedin": {
+      "fr": "Me contacter sur LinkedIn",
+      "en": "Contact me on LinkedIn"
+    },
+    "voir-ma-publication-de-soutenance": {
+      "fr": "Voir ma publication de soutenance",
+      "en": "View my graduation announcement"
+    },
+    "electronique-telecommunications-r-d": {
+      "fr": "Électronique · Télécommunications · R&D",
+      "en": "Electronics · Telecommunications · R&D"
+    },
+    "fermer": {
+      "fr": "Fermer",
+      "en": "Close"
+    },
+    "titre-page": {
+      "fr": "Makhary Fall | Ingénieur réseaux et télécommunications",
+      "en": "Makhary Fall | Network and Telecommunications Engineer"
+    },
+    "description": {
+      "fr": "Makhary Fall, ingénieur en électronique et télécommunications. Réseaux IP/MPLS, SDN, automatisation et intelligence artificielle.",
+      "en": "Makhary Fall, Electronics and Telecommunications Engineer. IP/MPLS networks, SDN, automation and artificial intelligence."
+    },
+    "legende-schema": {
+      "fr": "Schéma de principe · Topologie fictive",
+      "en": "Concept diagram · Fictional topology"
+    },
+    "makhary-fall-accueil": {
+      "fr": "Makhary Fall accueil",
+      "en": "Makhary Fall home"
+    },
+    "ouvrir-la-navigation": {
+      "fr": "Ouvrir la navigation",
+      "en": "Open navigation"
+    },
+    "choix-de-la-langue": {
+      "fr": "Choix de la langue",
+      "en": "Choose language"
+    },
+    "fermer-2": {
+      "fr": "Fermer",
+      "en": "Close"
+    },
+    "portrait-description": {
+      "fr": "Portrait professionnel de Makhary Fall",
+      "en": "Professional portrait of Makhary Fall"
+    },
+    "description-schema": {
+      "fr": "Schéma conceptuel de deux chemins de routage",
+      "en": "Conceptual diagram showing two routing paths"
+    },
+    "portrait-soutenance-description": {
+      "fr": "Makhary Fall en tenue de diplômé devant l’Université Gaston Berger",
+      "en": "Makhary Fall in graduation attire outside Gaston Berger University"
+    }
+  },
+  "liens": {
+    "linkedin": "https://www.linkedin.com/in/makhary-fall/",
+    "soutenance": "https://www.linkedin.com/feed/update/urn:li:activity:7539753661435080704/"
+  },
+  "projets": {
+    "research": {
+      "fr": {
+        "label": "Mémoire · 17/20, mention Très Bien",
+        "title": "Automatisation et optimisation des réseaux IP/MPLS par IA et SDN",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "schema-recherche.svg",
+            "alt": "Topologie et chemins de routage étudiés"
+          },
+          {
+            "type": "heading",
+            "text": "Problématique"
+          },
+          {
+            "type": "paragraph",
+            "text": "Comment mieux adapter l’acheminement du trafic aux besoins de performance dans des réseaux IP/MPLS, en exploitant la programmabilité du SDN et les méthodes d’intelligence artificielle ?"
+          },
+          {
+            "type": "heading",
+            "text": "Axes de travail"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Architecture et fonctionnement des réseaux IP/MPLS.",
+              "Étude des réseaux programmables et des mécanismes d’automatisation.",
+              "Optimisation des chemins de routage et qualité de service."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Validation académique"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mémoire soutenu le 17 décembre 2026 à l’Université Gaston Berger. Note : 17/20, mention Très Bien."
+          },
+          {
+            "type": "note",
+            "text": "Les résultats chiffrés détaillés seront ajoutés après validation des éléments publiables du mémoire."
+          },
+          {
+            "type": "link",
+            "text": "Publication de soutenance",
+            "link": "soutenance"
+          }
+        ]
+      },
+      "en": {
+        "label": "Master’s thesis · 17/20, Très Bien distinction",
+        "title": "Automation and optimization of IP/MPLS networks using AI and SDN",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "schema-recherche.svg",
+            "alt": "Network topology and routing paths studied"
+          },
+          {
+            "type": "heading",
+            "text": "Research question"
+          },
+          {
+            "type": "paragraph",
+            "text": "How can IP/MPLS traffic forwarding be adapted to performance requirements by leveraging SDN programmability and artificial intelligence methods?"
+          },
+          {
+            "type": "heading",
+            "text": "Research areas"
+          },
+          {
+            "type": "list",
+            "items": [
+              "IP/MPLS network architecture and operation.",
+              "Programmable networks and automation mechanisms.",
+              "Routing path optimization and quality of service."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Academic assessment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Thesis defended on December 17, 2026 at Gaston Berger University. Grade: 17/20, Très Bien distinction."
+          },
+          {
+            "type": "note",
+            "text": "Detailed quantitative results will be added after the thesis material suitable for publication is validated."
+          },
+          {
+            "type": "link",
+            "text": "Thesis defense announcement",
+            "link": "soutenance"
+          }
+        ]
+      }
+    },
+    "wifi": {
+      "fr": {
+        "label": "Smart Campus · UGB / CCOS",
+        "title": "UGB WiFi Observatory V7",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Enjeu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Rendre l’inventaire des points d’accès Wi-Fi plus lisible et exploitable pour la gestion du campus."
+          },
+          {
+            "type": "heading",
+            "text": "Solution"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Cartographie interactive des villages et des points d’accès.",
+              "Recherche et gestion des équipements par village et bloc.",
+              "Modes de visualisation 2D et 3D, et interface de pilotage."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Valeur"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une présentation structurée des informations d’inventaire, pour faciliter le repérage des équipements et la lecture de la situation Wi-Fi."
+          },
+          {
+            "type": "note",
+            "text": "Version V7 fondée sur un relevé d’inventaire du 6 octobre 2026. Données statiques, non temps réel. Les emplacements et détails d’infrastructure ne sont pas diffusés dans ce portfolio."
+          }
+        ]
+      },
+      "en": {
+        "label": "Smart Campus · UGB / CCOS",
+        "title": "UGB WiFi Observatory V7",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Challenge"
+          },
+          {
+            "type": "paragraph",
+            "text": "Make the Wi-Fi access point inventory easier to interpret and use for campus management."
+          },
+          {
+            "type": "heading",
+            "text": "Solution"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Interactive mapping of campus residential areas and access points.",
+              "Search and manage equipment by residential area and block.",
+              "2D and 3D visualization modes and a management interface."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Value"
+          },
+          {
+            "type": "paragraph",
+            "text": "Structured inventory information to help locate equipment and understand the campus Wi-Fi situation."
+          },
+          {
+            "type": "note",
+            "text": "V7 is based on an inventory survey dated October 6, 2026. Static data, not real time. Infrastructure locations and details are not disclosed in this portfolio."
+          }
+        ]
+      }
+    },
+    "swim": {
+      "fr": {
+        "label": "Projet collaboratif · Premier prix",
+        "title": "SWIM Guardian",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Enjeu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Faciliter le contrôle et la validation des données aéronautiques en préservant leur disponibilité, leur intégrité et leur traçabilité."
+          },
+          {
+            "type": "heading",
+            "text": "Architecture du projet d’équipe"
+          },
+          {
+            "type": "list",
+            "items": [
+              "RPA et DataTables pour la préparation et la structuration des données.",
+              "Checklists de contrôle et orchestration des workflows via UiPath Maestro.",
+              "Agent IA et serveur MCP pour assister les analyses et interroger les services autorisés.",
+              "Validation humaine lorsqu’une anomalie nécessite une décision."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Distinction"
+          },
+          {
+            "type": "paragraph",
+            "text": "Premier prix de l’équipe G5-UGB aux ASECNA Innovation Days 2026, catégorie ATM–SWIM/AIXM 5.1."
+          },
+          {
+            "type": "note",
+            "text": "Projet collectif. Les responsabilités individuelles et les détails techniques complémentaires pourront être documentés ultérieurement."
+          }
+        ]
+      },
+      "en": {
+        "label": "Collaborative project · First prize",
+        "title": "SWIM Guardian",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Challenge"
+          },
+          {
+            "type": "paragraph",
+            "text": "Facilitate aeronautical data checking and validation while preserving availability, integrity and traceability."
+          },
+          {
+            "type": "heading",
+            "text": "Team project architecture"
+          },
+          {
+            "type": "list",
+            "items": [
+              "RPA and DataTables for data preparation and structuring.",
+              "Control checklists and workflow orchestration using UiPath Maestro.",
+              "AI agent and MCP server to assist analysis and query authorized services.",
+              "Human validation when an anomaly requires a decision."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Award"
+          },
+          {
+            "type": "paragraph",
+            "text": "First prize for team G5-UGB at ASECNA Innovation Days 2026, ATM–SWIM/AIXM 5.1 category."
+          },
+          {
+            "type": "note",
+            "text": "Collaborative project. Individual responsibilities and further technical details can be documented later."
+          }
+        ]
+      }
+    }
+  },
+  "projetsSupplementaires": []
+}
